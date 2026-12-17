@@ -1,6 +1,6 @@
 # Victor Reader TTS
 
-Version 0.1.0, by Johnathon Wilcox.
+Version 0.2.0, by Johnathon Wilcox.
 
 A separate prototype NVDA add-on inspired by the first-generation Victor
 Reader Stream.
@@ -11,6 +11,7 @@ Reader Stream.
 - **NVDA+Alt+2** — play the Tom sample
 - **NVDA+Alt+3** — play the Blair sample (from the
   first-generation Stream video)
+- **NVDA+Alt+4** — play the Daniel sample
 - **NVDA+Alt+0** — stop
 
 ## Status
