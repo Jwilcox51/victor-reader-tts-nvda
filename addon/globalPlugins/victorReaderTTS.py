@@ -24,6 +24,7 @@ SAMPLES = {
     "samantha": ("Samantha", os.path.join(ADDON_DIR, "samples", "sam0.mp3")),
     "tom": ("Tom", os.path.join(ADDON_DIR, "samples", "tom0.mp3")),
     "blair": ("Blair", os.path.join(ADDON_DIR, "samples", "blair.mp3")),
+    "daniel": ("Daniel", os.path.join(ADDON_DIR, "samples", "daniel.mp3")),
 }
 ALIAS = "victorReaderTTSSample"
 
@@ -74,6 +75,10 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
     @script(description="Play the Victor Reader Blair sample", gesture="kb:NVDA+alt+3")
     def script_playBlair(self, gesture):
         _play_sample("blair")
+
+    @script(description="Play the Victor Reader Daniel sample", gesture="kb:NVDA+alt+4")
+    def script_playDaniel(self, gesture):
+        _play_sample("daniel")
 
     @script(description="Stop the Victor Reader voice sample", gesture="kb:NVDA+alt+0")
     def script_stopSample(self, gesture):
