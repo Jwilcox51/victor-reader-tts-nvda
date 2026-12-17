@@ -1,0 +1,20 @@
+# Victor Reader TTS for NVDA
+
+By Johnathon Wilcox.
+
+A separate prototype NVDA add-on inspired by the first-generation Victor
+Reader Stream, with Samantha and Tom Vocalizer voice samples and a place for
+Blair, the human narrator of the old Stream's recorded prompts.
+
+Commands: NVDA+Alt+1 Samantha, NVDA+Alt+2 Tom, NVDA+Alt+3 Blair sample
+(awaiting video), NVDA+Alt+0 stop.
+
+This prototype plays samples; it is not a synthesizer yet. A real
+synthesizer needs a lawful Vocalizer engine/voice package for Samantha and
+Tom. Blair was a human prompt narrator, not a TTS voice.
+
+Build with `python build.py`.
+
+Code licence: GPL-2.0-only. Bundled recordings are not covered by that
+licence; rights remain with their respective owners and redistribution
+permission should be confirmed before any public store listing.
