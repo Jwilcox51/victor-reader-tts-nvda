@@ -3,11 +3,11 @@
 By Johnathon Wilcox.
 
 A separate prototype NVDA add-on inspired by the first-generation Victor
-Reader Stream, with Samantha and Tom Vocalizer voice samples and a place for
+Reader Stream, with Samantha, Tom, and Daniel Vocalizer voice samples and
 Blair, the human narrator of the old Stream's recorded prompts.
 
-Commands: NVDA+Alt+1 Samantha, NVDA+Alt+2 Tom, NVDA+Alt+3 Blair sample
-(awaiting video), NVDA+Alt+0 stop.
+Commands: NVDA+Alt+1 Samantha, NVDA+Alt+2 Tom, NVDA+Alt+3 Blair, NVDA+Alt+4 Daniel,
+NVDA+Alt+0 stop.
 
 This prototype plays samples; it is not a synthesizer yet. A real
 synthesizer needs a lawful Vocalizer engine/voice package for Samantha and
