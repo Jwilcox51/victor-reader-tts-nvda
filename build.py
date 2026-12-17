@@ -5,7 +5,7 @@ import zipfile
 
 ROOT = pathlib.Path(__file__).parent
 SOURCE = ROOT / "addon"
-OUTPUT = ROOT / "dist" / "victorReaderTTS-0.2.0.nvda-addon"
+OUTPUT = ROOT / "dist" / "victorReaderTTS-0.2.1.nvda-addon"
 
 
 def main():
