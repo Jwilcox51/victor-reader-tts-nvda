@@ -9,7 +9,7 @@ except Exception:
 
 class SynthDriver(SynthDriver):
     name = "victorReaderTTS"
-    description = ""Victor Reader TTS""
+    description = "Victor Reader TTS"
     supportedSettings = ()
     @classmethod
     def check(cls):
