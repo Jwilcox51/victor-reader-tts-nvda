@@ -1,6 +1,6 @@
 # Victor Reader TTS
 
-Version 0.2.0, by Johnathon Wilcox.
+Version 0.2.1, by Johnathon Wilcox.
 
 A separate prototype NVDA add-on inspired by the first-generation Victor
 Reader Stream.
@@ -31,3 +31,9 @@ voice is created by its rights holders.
 3. Test in NVDA on Windows: voice switching, rate, pitch, volume,
    cancellation, punctuation, and spelling.
 4. Prepare for NV Access only after testing and rights are clear.
+
+## Credits
+
+Built with Muse from Meta (Angie), working with Johnathon Wilcox.
+GitHub collaboration has been requested; GitHub Copilot had not been used
+to build this add-on as of this version.
